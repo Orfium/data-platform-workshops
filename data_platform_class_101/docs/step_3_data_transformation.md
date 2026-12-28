@@ -205,7 +205,7 @@ dbt run-operation stage_external_sources -t prod
   * [Model properties and configuration](https://docs.getdbt.com/reference/model-properties)
 ### DBT Tests
   * [About Tests](https://docs.getdbt.com/docs/build/tests)
-  * [DBT Great Expectations](https://github.com/calogica/dbt-expectations)
+  * [DBT Great Expectations](https://github.com/metaplane/dbt-expectations)
 ### DBT CLI
   * [DBT CLI Basics](https://docs.getdbt.com/docs/running-a-dbt-project/run-your-dbt-projects)
   * [DBT Model Selection Syntax](https://docs.getdbt.com/reference/node-selection/syntax)
